@@ -30,7 +30,7 @@ DonasiKu adalah aplikasi Android untuk berbagi sesama,peduli dengan sekitar,dan 
 4. Jalankan di Emulator / Device
 
 ## Target Pengguna
-Remaja dan mahasiswa yang ingin berbagi cerita secara aman.
+semua pengguna
 
 ## 📜 Lisensi
 Apache 2.0
