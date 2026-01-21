@@ -1,13 +1,14 @@
 # UAS_PEMROGRAMAN_WEB_2
-# Curhatin - Aplikasi Curhat Anak Muda
+# Donasiku - Aplikasi Donasiku
 
-Curhatin adalah aplikasi Android untuk berbagi cerita, curhatan, dan perasaan secara anonim.
+DonasiKu adalah aplikasi Android untuk berbagi sesama,peduli dengan sekitar,dan bantuan bencana alam berupa uang.
 
 ## Fitur
 - Splash Screen
 - Login & Register
-- List Chat
-- Chat anonim
+- Laporan dana
+- Form donasi
+- Riwayat donasi
 - UI sederhana dan nyaman
 
 ## Teknologi
@@ -21,7 +22,6 @@ Curhatin adalah aplikasi Android untuk berbagi cerita, curhatan, dan perasaan se
 - SplashActivity
 - LoginActivity
 - RegisterActivity
-- ChatListActivity
 
 ## Cara Menjalankan
 1. Clone repository
